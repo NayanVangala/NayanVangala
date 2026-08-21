@@ -14,6 +14,11 @@
 
 student developer who learns by building and breaking things. i spend most of my time on hardware/software hybrids — smart glasses, embedded systems, on-device ML — and hackathons. lately obsessed with accessibility tech and agents that automate the boring parts of building.
 
+### `$ currently building`
+
+**[adeia](https://adeia.xyz)** · [source](https://github.com/NayanVangala/adeia)
+permissions layer for ai agents. you set the limits, your agent asks before it acts, small things run, anything over your line stops and emails you until you approve it. every decision is recorded — including whether a person approved it or a model did. live in production on turso + vercel, 522 tests.
+
 ### `$ projects`
 
 **[findr](https://github.com/NayanVangala/findr)**
