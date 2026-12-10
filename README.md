@@ -25,6 +25,13 @@ order-flow and volume profile replay terminal for the gold asia value model (gc 
 **satcrypt** *(conrad challenge 2026–2027, team of 4)*
 measures what post-quantum cryptography costs a cubesat radio link. classical, pq, and hybrid suites benchmarked over a seeded lossy link emulator with packet-level metrics (51 tests).
 
+### `$ open source`
+
+**[traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot)** *(open prs, in review)*
+- [#3706](https://github.com/traceroot-ai/traceroot/pull/3706) — align `applyCapturePolicy` structured redaction (sql tables, `{key, value}` pairs, crypto/auth keys) with `redactValue` and preserve valid json
+- [#3705](https://github.com/traceroot-ai/traceroot/pull/3705) — preserve non-tag angle brackets and metric comparisons in loop findings while keeping html + uri/email autolink stripping
+- [#3704](https://github.com/traceroot-ai/traceroot/pull/3704) — sanitize persisted `runError` and outbound sse `message_end` error frames through `publicErrorMessage()`
+
 ### `$ projects`
 
 **wearables & hardware**
