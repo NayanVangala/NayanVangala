@@ -27,10 +27,19 @@ measures what post-quantum cryptography costs a cubesat radio link. classical, p
 
 ### `$ open source`
 
-**[traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot)** *(open prs, in review)*
-- [#3706](https://github.com/traceroot-ai/traceroot/pull/3706) — align `applyCapturePolicy` structured redaction (sql tables, `{key, value}` pairs, crypto/auth keys) with `redactValue` and preserve valid json
-- [#3705](https://github.com/traceroot-ai/traceroot/pull/3705) — preserve non-tag angle brackets and metric comparisons in loop findings while keeping html + uri/email autolink stripping
-- [#3704](https://github.com/traceroot-ai/traceroot/pull/3704) — sanitize persisted `runError` and outbound sse `message_end` error frames through `publicErrorMessage()`
+**[traceroot-ai](https://github.com/traceroot-ai)** · 19 prs across 11 repos since dec 2026, 1 merged
+
+*merged*
+- [traceroot-terraform-aws #36](https://github.com/traceroot-ai/traceroot-terraform-aws/pull/36) — default helm chart version 1.1.2 could never deploy (the module's own check requires ≥1.2.3); bumped the default to 1.2.3
+
+*open, in review*
+- [traceroot #4410](https://github.com/traceroot-ai/traceroot/pull/4410) — stripe webhook kept the paid plan when a subscription went unpaid/canceled; drop to free (past_due keeps the plan for the dunning window), 19 tests
+- [traceroot #3706](https://github.com/traceroot-ai/traceroot/pull/3706) — align `applyCapturePolicy` structured redaction (sql tables, `{key, value}` pairs, crypto/auth keys) with `redactValue` and preserve valid json
+- [traceroot #3705](https://github.com/traceroot-ai/traceroot/pull/3705) — preserve non-tag angle brackets and metric comparisons in loop findings while keeping html + uri/email autolink stripping
+- [traceroot #3704](https://github.com/traceroot-ai/traceroot/pull/3704) — sanitize persisted `runError` and outbound sse `message_end` error frames through `publicErrorMessage()`
+- [traceroot-codex-plugin #50](https://github.com/traceroot-ai/traceroot-codex-plugin/pull/50) — accept `TRACEROOT_ENABLED` as an alias for the odd-one-out `TRACE_TO_TRACEROOT`, full suite green
+- [traceroot-ts #305](https://github.com/traceroot-ai/traceroot-ts/pull/305) + [traceroot-py #379](https://github.com/traceroot-ai/traceroot-py/pull/379) — cleared the last retired `claude-3-opus` references out of both sdks
+- plus docs and config fixes across traceroot-k8s, traceroot-harbor, traceroot-pi-extension, traceroot-dify-plugin, and personal-agent-bench, all ci green
 
 ### `$ projects`
 
