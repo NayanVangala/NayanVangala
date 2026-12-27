@@ -27,10 +27,18 @@ measures what post-quantum cryptography costs a cubesat radio link. classical, p
 
 ### `$ open source`
 
-**[traceroot-ai](https://github.com/traceroot-ai)** · 19 prs across 11 repos since dec 2026, 1 merged
+**[traceroot-ai](https://github.com/traceroot-ai)** · 28 prs since dec 2026, 1 merged
 
 *merged*
 - [traceroot-terraform-aws #36](https://github.com/traceroot-ai/traceroot-terraform-aws/pull/36) — default helm chart version 1.1.2 could never deploy (the module's own check requires ≥1.2.3); bumped the default to 1.2.3
+
+*security sweep, dec 27: scanned all 22 org repos, ~39 verified findings, 9 prs*
+- [traceroot #4469](https://github.com/traceroot-ai/traceroot/pull/4469) — dev compose exposed the minio s3 port on all interfaces with a published default root password; bound to loopback
+- [traceroot #4470](https://github.com/traceroot-ai/traceroot/pull/4470) — prod preflight refused every default secret except the postgres password; closed that gap
+- [traceroot-py #383](https://github.com/traceroot-ai/traceroot-py/pull/383) — eval client forwarded the authorization header to other hosts on redirects; stripped on cross-host hops
+- [traceroot-py #384](https://github.com/traceroot-ai/traceroot-py/pull/384) + [traceroot-ts #306](https://github.com/traceroot-ai/traceroot-ts/pull/306) — eval save files written 0600 instead of world readable
+- [traceroot-cli #390](https://github.com/traceroot-ai/traceroot-cli/pull/390) + [traceroot-pi-extension #29](https://github.com/traceroot-ai/traceroot-pi-extension/pull/29) — plain http to a non-local host refused before any token is sent
+- [traceroot-terraform-aws #38](https://github.com/traceroot-ai/traceroot-terraform-aws/pull/38) — image_tag validation enforcing the module's own "git sha, never latest" rule
 
 *open, in review*
 - [traceroot #4410](https://github.com/traceroot-ai/traceroot/pull/4410) — stripe webhook kept the paid plan when a subscription went unpaid/canceled; drop to free (past_due keeps the plan for the dunning window), 19 tests
